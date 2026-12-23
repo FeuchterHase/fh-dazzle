@@ -18,6 +18,10 @@ Die Vorschau zeigt zwölf Haupt-Ribbons und zehn Untergrafiken in dreifacher Gr�
 
 [Website und Vorschau](https://friendly-helpers.de/mods/fh-dazzle) · [Installationspaket herunterladen](https://github.com/FeuchterHase/fh-dazzle/releases/download/v1.0.0/FH_Dazzle.zip)
 
+### Offizieller World of Warships ModHub
+
+Wargaming hat **[FH Dazzle im offiziellen ModHub](https://mods.worldofwarships.com/mod/427)** freigegeben. Für die manuelle Installation steht das Paket auch als GitHub-Release bereit.
+
 ### Download und Installation
 
 Für die manuelle Installation auf dem PC das Paket **`FH_Dazzle.zip`** verwenden. Es enthält die 72 PNGs und die Anleitungen `INSTALL_DE.txt` und `INSTALL_EN.txt`. Die automatischen „Source code“-Archive von GitHub enthalten die Projektvorschau.
@@ -55,6 +59,10 @@ The preview shows twelve main ribbons and ten sub-ribbons at three times their i
 ![English preview of FH Dazzle with diagonal bands on midnight blue. At the top left, half the ship remains above the waterline.](preview-en.png)
 
 [Website and preview](https://friendly-helpers.de/en/mods/fh-dazzle) · [Download the install package](https://github.com/FeuchterHase/fh-dazzle/releases/download/v1.0.0/FH_Dazzle.zip)
+
+### Official World of Warships ModHub
+
+Wargaming has approved **[FH Dazzle on the official ModHub](https://mods.worldofwarships.com/mod/427)**. You can also download the GitHub release for manual installation.
 
 ### Download and installation
 
